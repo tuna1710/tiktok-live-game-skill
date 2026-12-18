@@ -20,7 +20,7 @@ CATEGORIES_DIR = os.path.join(DATA_DIR, 'categories')
 DB_PATH = os.path.join(DATA_DIR, 'questions.db')
 QUESTIONS_JSON_PATH = os.path.join(DATA_DIR, 'questions.json')
 
-USER_API_KEY = 'AIzaSyBx7vEx2JCZxtoQpMBkmZQnfgsqn-ACgzo'
+USER_API_KEY = 'AI'
 env_key = os.getenv('GEMINI_API_KEY', '')
 DEFAULT_API_KEY = USER_API_KEY if (not env_key or env_key == 'PLACEHOLDER') else env_key
 
